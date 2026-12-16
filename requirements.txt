@@ -9,6 +9,7 @@ numpy
 odfpy
 openpyxl
 pandas
+pandas-stubs
 pip-chill
 pip-review
 pyside6
